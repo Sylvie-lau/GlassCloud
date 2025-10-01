@@ -1,0 +1,310 @@
+/* Make sure the nav is visible on this page */
+body .nav {
+    opacity: 1;
+}
+
+/* Main container for the checkout page */
+.checkout-container {
+    padding: 140px 20px 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Two-column grid layout for form and summary */
+.checkout-content {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* Main title for the checkout page */
+.checkout-title {
+    font-family: var(--font-primary);
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: var(--text-color-dark);
+}
+
+/* Spacing for each form section */
+.form-section {
+    margin-bottom: 40px;
+}
+
+/* Section titles with a bottom border */
+.section-title {
+    font-size: 1.5rem;
+    text-align: left;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Spacing for form groups and rows */
+.form-group, .form-row {
+    margin-bottom: 15px;
+}
+
+/* Layout for form inputs in a single row */
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+/* Make inputs in a row expand equally */
+.form-row > input {
+    flex: 1;
+}
+
+/* Make form groups in a row expand equally */
+.form-row .form-group {
+    flex: 1;
+}
+
+/* General styles for all form text inputs */
+#checkout-form input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-family: var(--font-secondary);
+    font-size: 1rem;
+    box-sizing: border-box;
+    background-color: var(--bg-base);
+    transition: all 0.3s ease;
+}
+
+/* Focus state for form text inputs */
+#checkout-form input:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(170, 184, 209, 0.5);
+    border-color: var(--accent-primary);
+}
+
+/* Styles for the Stripe card element */
+#card-element {
+    padding: 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--bg-base);
+    transition: all 0.3s ease;
+}
+
+/* Focus state for the card element */
+#card-element:focus-within {
+    box-shadow: 0 0 0 3px rgba(170, 184, 209, 0.5);
+    border-color: var(--accent-primary);
+}
+
+/* Area for displaying card error messages */
+#card-errors {
+    font-size: 0.9rem;
+    color: #fa755a;
+    margin-top: 10px;
+    min-height: 20px;
+}
+
+/* The sticky order summary sidebar */
+.checkout-summary {
+    background-color: #fdfdff;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid var(--border-color);
+    position: sticky;
+    top: 100px;
+}
+
+/* An individual item in the order summary */
+#checkout-items .order-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Remove border from the last item in the list */
+#checkout-items .order-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+/* Image of an item in the summary */
+#checkout-items img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Item title in the summary */
+.order-item-details h4 {
+    margin: 0 0 5px;
+    font-family: var(--font-primary);
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+/* Item description text in the summary */
+.order-item-details p {
+    margin: 0;
+    color: var(--text-color-light);
+    font-size: 0.9rem;
+}
+
+/* The section containing the order total */
+.order-total-section {
+    padding-top: 20px;
+    margin-top: 20px;
+    border-top: 1px solid var(--border-color);
+}
+
+/* Layout for the order total line */
+.order-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--text-color-dark);
+}
+
+/* Emphasized total price text */
+.order-total .total-price {
+    font-family: var(--font-primary);
+    font-size: 1.5rem;
+}
+
+/* The main "Place Order" button */
+.place-order-btn {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 8px;
+    background: var(--text-color-dark);
+    color: #fff;
+    font-family: var(--font-secondary);
+    font-weight: 600;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover state for the "Place Order" button */
+.place-order-btn:hover {
+    background: #2a2e3a;
+    transform: translateY(-2px);
+}
+
+/* Disabled state for the "Place Order" button */
+.place-order-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Checkout button style used in the cart sidebar */
+.checkout-button-sidebar {
+    display: block;
+    width: 100%;
+    padding: 18px;
+    background: var(--text-color-dark);
+    color: #fff;
+    border: none;
+    border-radius: 15px;
+    font-family: var(--font-secondary);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    font-size: 1rem;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* --- PayPal & Payment Options Divider --- */
+
+.payment-divider {
+    text-align: center;
+    color: #aaa;
+    margin: 20px 0;
+}
+
+#paypal-button-container {
+    margin-top: 15px; 
+}
+
+/* Styles for screens up to 992px wide */
+@media (max-width: 992px) {
+    /* Switch to a single-column layout */
+    .checkout-content {
+        grid-template-columns: 1fr;
+    }
+    /* Unstick the summary and add margin */
+    .checkout-summary {
+        position: static;
+        margin-top: 40px;
+    }
+}
+
+/* Styles for screens up to 480px wide */
+@media (max-width: 480px) {
+    /* Stack form row items vertically */
+    .form-row {
+        flex-direction: column;
+    }
+    /* Reduce page padding */
+    .checkout-container {
+        padding: 120px 15px 40px;
+    }
+    /* Reduce summary padding */
+    .checkout-summary {
+        padding: 20px;
+    }
+}
+
+/* Styling for the country dropdown */
+#country {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-family: var(--font-secondary);
+    font-size: 1rem;
+    box-sizing: border-box;
+    background-color: var(--bg-base);
+    transition: all 0.3s ease;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23718096' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6,9 12,15 18,9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px;
+    padding-right: 40px;
+    cursor: pointer;
+}
+
+/* Focus state for the country dropdown */
+#country:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(170, 184, 209, 0.5);
+    border-color: var(--accent-primary);
+}
+
+/* Styles for the <option> elements in the country dropdown */
+#country option {
+    padding: 10px;
+    background-color: var(--bg-base);
+    color: var(--text-color-dark);
+}
+
+/* Hover state for country dropdown options */
+#country option:hover {
+    background-color: var(--accent-primary);
+    color: white;
+}

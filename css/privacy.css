@@ -1,0 +1,126 @@
+/* Privacy page layout */
+.privacy-page {
+    padding-top: 90px;
+    min-height: 100vh;
+}
+
+/* Content wrapper with centered max-width */
+.privacy-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 80px 40px 120px;
+}
+
+/* Main heading */
+.privacy-container h1 {
+    font-family: var(--font-primary);
+    font-size: 3rem;
+    font-weight: 400;
+    color: var(--text-color-dark);
+    margin: 0 0 15px 0;
+    letter-spacing: -0.5px;
+}
+
+/* Effective date below title */
+.effective-date {
+    font-size: 0.95rem;
+    color: var(--text-color-light);
+    margin: 0 0 50px 0;
+    font-weight: 400;
+}
+
+/* Introduction paragraph styling */
+.intro-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--text-color-light);
+    margin-bottom: 60px;
+}
+
+/* Section spacing */
+.policy-section {
+    margin-bottom: 50px;
+}
+
+/* Section headings */
+.policy-section h2 {
+    font-family: var(--font-primary);
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--text-color-dark);
+    margin: 0 0 20px 0;
+    letter-spacing: -0.3px;
+}
+
+/* Subsection headings */
+.policy-section h3 {
+    font-family: var(--font-secondary);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-color-dark);
+    margin: 30px 0 12px 0;
+}
+
+/* Paragraph text */
+.policy-section p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--text-color-light);
+    margin: 0 0 15px 0;
+}
+
+/* List styling */
+.policy-section ul {
+    margin: 15px 0 20px 0;
+    padding-left: 20px;
+    list-style: none;
+}
+
+.policy-section ul li {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--text-color-light);
+    margin-bottom: 8px;
+    position: relative;
+    padding-left: 20px;
+}
+
+/* Custom bullet points */
+.policy-section ul li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--accent-primary);
+}
+
+/* Link styling */
+.policy-section a {
+    color: var(--text-color-dark);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent-primary);
+    transition: border-color 0.3s ease;
+}
+
+.policy-section a:hover {
+    border-bottom-color: var(--text-color-dark);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .privacy-container {
+        padding: 60px 25px 80px;
+    }
+
+    .privacy-container h1 {
+        font-size: 2.2rem;
+    }
+
+    .policy-section h2 {
+        font-size: 1.4rem;
+    }
+
+    .intro-text {
+        font-size: 1rem;
+        margin-bottom: 40px;
+    }
+}
